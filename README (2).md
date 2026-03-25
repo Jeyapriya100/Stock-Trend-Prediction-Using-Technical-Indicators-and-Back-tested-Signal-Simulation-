@@ -20,8 +20,8 @@ This project builds a machine learning pipeline that:
 
 | Stock Code | Description |
 |---|---|
-| CI | Cholamandalam Investment |
-| GB | Greaves Boilers |
+| CI | - |
+| GB | - |
 | IOCL | Indian Oil Corporation Ltd |
 | ITC | ITC Limited |
 
